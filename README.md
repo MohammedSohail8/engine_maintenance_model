@@ -10,11 +10,11 @@ This model predicts **Engine Condition** using multiple engine sensor parameters
 - **Task Type:** Classification
 
 ## Evaluation Metrics
-|                  | Best Params                                 |   Accuracy |   Precision |   Recall |   F1-Score |
-|:-----------------|:--------------------------------------------|-----------:|------------:|---------:|-----------:|
-| RandomForest     | {'max_depth': None, 'n_estimators': 200}    |   0.802502 |    0.815152 | 0.888137 |   0.850081 |
-| GradientBoosting | {'learning_rate': 0.1, 'n_estimators': 150} |   0.676383 |    0.701607 | 0.846865 |   0.767423 |
-| AdaBoost         | {'learning_rate': 0.5, 'n_estimators': 50}  |   0.666145 |    0.682343 | 0.880244 |   0.768761 |
+|                  |   F1-Score |
+|:-----------------|-----------:|
+| RandomForest     |   0.963115 |
+| GradientBoosting |   0.775914 |
+| AdaBoost         |   0.76212  |
 
 ## Dataset
 Dataset used is hosted in the Hugging Face dataset hub:
