@@ -29,12 +29,11 @@ import pandas as pd
 
 model_path = hf_hub_download(
     repo_id="MohammedSohail/engine_maintenance_model",
-    filename="models/best_model.pkl" # Corrected path to match previous upload
+    filename="models/best_model.pkl" 
 )
 
 model = joblib.load(model_path)
 
-# Example prediction (assuming `new_data` is a pandas DataFrame with features)
 # new_data = pd.DataFrame([
 #     [750, 3.5, 6.0, 2.5, 80.0, 75.0] # Example sensor values
 # ], columns=['Engine rpm', 'Lub oil pressure', 'Fuel pressure', 'Coolant pressure', 'lub oil temp', 'Coolant temp'])
